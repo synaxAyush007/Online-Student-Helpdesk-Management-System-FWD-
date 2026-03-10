@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submit Query - Student Helpdesk</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">student.co</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="query.html" class="active">Submit Query</a></li>
+            <li><a href="helpdesk.html">Helpdesk</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="form-container">
+        <h2>Submit Your Query</h2>
+        <p>Fill out the form below to submit an academic or administrative query.</p>
+        <form id="queryForm" class="custom-form">
+            <div class="form-group">
+                <label for="studentName">Student Name <span class="required">*</span></label>
+                <input type="text" id="studentName" name="studentName" required placeholder="Enter your full name">
+            </div>
+            <div class="form-group">
+                <label for="email">Email <span class="required">*</span></label>
+                <input type="email" id="email" name="email" required placeholder="Enter your student email">
+            </div>
+            <div class="form-group">
+                <label for="department">Department</label>
+                <select id="department" name="department" required>
+                    <option value="">Select Department</option>
+                    <option value="Computer Science">Computer Science</option>
+                    <option value="Mechanical Engineering">Mechanical Engineering</option>
+                    <option value="Business Administration">Business Administration</option>
+                    <option value="Arts & Humanities">Arts & Humanities</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="subject">Subject <span class="required">*</span></label>
+                <input type="text" id="subject" name="subject" required placeholder="Brief subject of your query">
+            </div>
+            <div class="form-group">
+                <label for="message">Query Message <span class="required">*</span></label>
+                <textarea id="message" name="message" rows="5" required placeholder="Describe your issue in detail"></textarea>
+            </div>
+            <button type="submit" class="btn primary-btn submit-btn">Submit Query</button>
+            <div id="querySuccessMessage" class="success-message hidden">
+                Your query has been submitted successfully.
+            </div>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Online Student Helpdesk Management System. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
